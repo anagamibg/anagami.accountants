@@ -1,0 +1,48 @@
+[
+    {
+        "id": "9ea3f1c",
+        "elType": "container",
+        "settings": {
+            "min_height": {
+                "unit": "px",
+                "size": 500,
+                "sizes": []
+            },
+            "flex_justify_content": "center"
+        },
+        "elements": [
+            {
+                "id": "f9bdb73",
+                "elType": "widget",
+                "settings": {
+                    "image": {
+                        "url": "https://anagami.accountants/wp-content/uploads/2025/05/anagami_da_horizontal.png",
+                        "id": 383,
+                        "size": "",
+                        "alt": "",
+                        "source": "library"
+                    },
+                    "image_size": "full",
+                    "width": {
+                        "unit": "px",
+                        "size": 200,
+                        "sizes": []
+                    },
+                    "width_tablet": {
+                        "unit": "px",
+                        "size": "",
+                        "sizes": []
+                    },
+                    "width_mobile": {
+                        "unit": "px",
+                        "size": "",
+                        "sizes": []
+                    }
+                },
+                "elements": [],
+                "widgetType": "image"
+            }
+        ],
+        "isInner": false
+    }
+]
