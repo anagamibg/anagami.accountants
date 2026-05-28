@@ -1,0 +1,55 @@
+[
+    {
+        "id": "668d621",
+        "elType": "container",
+        "settings": {
+            "flex_direction": "column",
+            "padding": {
+                "unit": "px",
+                "top": "100",
+                "right": "20",
+                "bottom": "100",
+                "left": "20",
+                "isLinked": false
+            }
+        },
+        "elements": [
+            {
+                "id": "12787b2",
+                "elType": "widget",
+                "settings": {
+                    "__dynamic__": {
+                        "title": "[elementor-tag id=\"\" name=\"archive-title\" settings=\"%7B%22include_context%22%3A%22%22%7D\"]"
+                    },
+                    "title": "Add Your Heading Text Here"
+                },
+                "elements": [],
+                "widgetType": "theme-archive-title"
+            },
+            {
+                "id": "a27a6cf",
+                "elType": "widget",
+                "settings": {
+                    "template_id": 1698,
+                    "alternate_templates": [
+                        {
+                            "template_id": null,
+                            "_id": "39aeb73"
+                        }
+                    ],
+                    "pagination_page_limit": "5",
+                    "pagination_prev_label": "Previous",
+                    "pagination_next_label": "Next",
+                    "text": "Load More",
+                    "load_more_no_posts_custom_message": "No more posts to show",
+                    "nothing_found_message_text": "It seems we can’t find what you’re looking for.",
+                    "equal_height": "yes",
+                    "posts_per_page": 99
+                },
+                "elements": [],
+                "widgetType": "loop-grid"
+            }
+        ],
+        "isInner": false
+    }
+]
