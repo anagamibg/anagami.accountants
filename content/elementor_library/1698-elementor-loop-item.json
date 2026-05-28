@@ -1,0 +1,224 @@
+[
+    {
+        "id": "7b0b29f",
+        "elType": "container",
+        "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+                "column": "20",
+                "row": "20",
+                "isLinked": true,
+                "unit": "px",
+                "size": 20
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_border": "solid",
+            "border_width": {
+                "unit": "px",
+                "top": "1",
+                "right": "1",
+                "bottom": "1",
+                "left": "1",
+                "isLinked": true
+            },
+            "border_color": "#8081874F",
+            "border_radius": {
+                "unit": "px",
+                "top": "20",
+                "right": "20",
+                "bottom": "20",
+                "left": "20",
+                "isLinked": false
+            },
+            "margin": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "0",
+                "left": "0",
+                "isLinked": false
+            },
+            "padding": {
+                "unit": "px",
+                "top": "0",
+                "right": "0",
+                "bottom": "20",
+                "left": "0",
+                "isLinked": false
+            }
+        },
+        "elements": [
+            {
+                "id": "005a322",
+                "elType": "widget",
+                "settings": {
+                    "__dynamic__": {
+                        "image": "[elementor-tag id=\"\" name=\"post-featured-image\" settings=\"%7B%22fallback%22%3A%7B%22url%22%3A%22%22%2C%22id%22%3A%22%22%2C%22size%22%3A%22%22%7D%7D\"]",
+                        "link": "[elementor-tag id=\"e1a3ef1\" name=\"post-url\" settings=\"%7B%7D\"]"
+                    },
+                    "link_to": "custom",
+                    "image_border_radius": {
+                        "unit": "px",
+                        "top": "20",
+                        "right": "20",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                    },
+                    "height": {
+                        "unit": "px",
+                        "size": 260,
+                        "sizes": []
+                    }
+                },
+                "elements": [],
+                "widgetType": "theme-post-featured-image"
+            },
+            {
+                "id": "8e2fe32",
+                "elType": "widget",
+                "settings": {
+                    "icon_list": [
+                        {
+                            "selected_icon": {
+                                "value": "fas fa-calendar",
+                                "library": "fa-solid"
+                            },
+                            "_id": "217c575",
+                            "date_format": "0",
+                            "custom_date_format": "F j, Y",
+                            "custom_time_format": "g:i a",
+                            "link": "",
+                            "show_icon": "none"
+                        }
+                    ],
+                    "text_indent": {
+                        "unit": "px",
+                        "size": 0,
+                        "sizes": []
+                    },
+                    "icon_typography_typography": "custom",
+                    "icon_typography_font_size": {
+                        "unit": "px",
+                        "size": 14,
+                        "sizes": []
+                    },
+                    "_margin": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "0",
+                        "bottom": "-20",
+                        "left": "0",
+                        "isLinked": false
+                    },
+                    "_padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "20",
+                        "bottom": "0",
+                        "left": "20",
+                        "isLinked": false
+                    },
+                    "__globals__": {
+                        "text_color": "globals/colors?id=accent"
+                    }
+                },
+                "elements": [],
+                "widgetType": "post-info"
+            },
+            {
+                "id": "e335f76",
+                "elType": "widget",
+                "settings": {
+                    "__dynamic__": {
+                        "title": "[elementor-tag id=\"\" name=\"post-title\" settings=\"%7B%22before%22%3A%22%22%2C%22after%22%3A%22%22%2C%22fallback%22%3A%22%22%7D\"]"
+                    },
+                    "title": "Add Your Heading Text Here",
+                    "header_size": "h4",
+                    "_padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "20",
+                        "bottom": "0",
+                        "left": "20",
+                        "isLinked": false
+                    }
+                },
+                "elements": [],
+                "widgetType": "theme-post-title"
+            },
+            {
+                "id": "190b45e",
+                "elType": "widget",
+                "settings": {
+                    "__dynamic__": {
+                        "excerpt": "[elementor-tag id=\"\" name=\"post-excerpt\" settings=\"%7B%22max_length%22%3A26%2C%22apply_to_post_content%22%3A%22yes%22%2C%22after%22%3A%22...%22%7D\"]"
+                    },
+                    "_margin": {
+                        "unit": "px",
+                        "top": "-10",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                    },
+                    "_padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "20",
+                        "bottom": "0",
+                        "left": "20",
+                        "isLinked": false
+                    },
+                    "_flex_size": "grow"
+                },
+                "elements": [],
+                "widgetType": "theme-post-excerpt"
+            },
+            {
+                "id": "0e389e5",
+                "elType": "widget",
+                "settings": {
+                    "text": "Read more",
+                    "typography_typography": "custom",
+                    "typography_font_size": {
+                        "unit": "px",
+                        "size": 16,
+                        "sizes": []
+                    },
+                    "text_padding": {
+                        "unit": "px",
+                        "top": "10",
+                        "right": "20",
+                        "bottom": "10",
+                        "left": "20",
+                        "isLinked": false
+                    },
+                    "_margin": {
+                        "unit": "px",
+                        "top": "-20",
+                        "right": "0",
+                        "bottom": "0",
+                        "left": "0",
+                        "isLinked": false
+                    },
+                    "_padding": {
+                        "unit": "px",
+                        "top": "0",
+                        "right": "20",
+                        "bottom": "0",
+                        "left": "20",
+                        "isLinked": false
+                    },
+                    "__dynamic__": {
+                        "link": "[elementor-tag id=\"252c5a3\" name=\"post-url\" settings=\"%7B%7D\"]"
+                    }
+                },
+                "elements": [],
+                "widgetType": "button"
+            }
+        ],
+        "isInner": false
+    }
+]
